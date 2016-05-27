@@ -32,22 +32,26 @@ Batch example:
 ```
 
 ## Sync Inventory with Drop
-| URL
-https://<DOMAIN>/api/rest/v001/store/<STORE ID>/barcode/sync_clear
-Method	PATCH
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/sync_clear
+| --- | --- |
+| Method | PATCH |
+
 Same, as Sync Inventory Endpoint, except will clear inventory not listed in the batch. It's a safe method as it will just mark in_stock parameter to 0. For real inventory deletion DELETE method should be used.
-Structs
-Base Inventory Struct
-Field Name	Description
-id	Inventory id, int
-price	Item price, float
-special_price	Special price, float
-special_price_on	Special price enabled/disable, bool
-special_price_amount	Amount of items in stock with special price, int
-proof	Alcohol proof, float
-abv	Alcohol by value, float
-bottle_size	Bottle size in ml, int
-in_stock	Amount of items in stock (regular price), int
+
+# Structs
+## Base Inventory Struct
+| Field Name | Description |
+| --- | --- |
+| id | Inventory id, int |
+| price | Item price, float |
+| special_price | Special price, float | 
+| special_price_on | Special price enabled/disable, bool |
+| special_price_amount | Amount of items in stock with special price, int |
+| proof | Alcohol proof, float | 
+| abv | Alcohol by value, float | 
+| bottle_size | Bottle size in ml, int |
+| in_stock | Amount of items in stock (regular price), int |
+
 Wine Inventory Struct
 Same as Base Inventory Struct, +additional param:
 Field Name	Description
