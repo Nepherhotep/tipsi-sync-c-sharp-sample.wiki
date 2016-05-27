@@ -65,7 +65,7 @@ Same as Base Inventory Struct, +additional param:
 | id | Tipsi wine id, int |
 | name | Wine name, str |
 | vintage | Wine vintage, str. Year (.e.g. "2003", "2005") or "NV" for non vintage |
-| winery | struct |
+| winery | [struct](#winery-struct) |
 | vineyard | struct |
 | designation | struct |
 | varietals | list of structs |
