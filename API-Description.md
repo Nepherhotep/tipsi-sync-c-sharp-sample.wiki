@@ -58,7 +58,7 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | Field Name | Description |
 | --- | --- |
 | wine | Related wine, struct |
-| status | Matching status, str - it can be 'match_pending', 'in_progress' or 'match_complete' |
+| status | Matching status, str - it can be match_pending, in_progress or match_complete |
 
 ## Wine Struct
 | Field Name | Description |
@@ -73,7 +73,7 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | country | [struct](#country-struct) |
 | region | [struct](#region-struct) |
 | sub_regions | list of [structs](#sub-region-struct) |
-| type | regular,fortified,sparkling,dessert,offdry |
+| type | regular, fortified, sparkling, dessert or offdry |
 | color | Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red |
 | label_url | Url of wine label image, str |
 | wine_url | URL to wine producer or re-seller |
