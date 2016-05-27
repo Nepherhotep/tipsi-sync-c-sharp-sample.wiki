@@ -1,5 +1,3 @@
-# Sample
-
 Usage:
 ```cs
 TipsiClient client = new TipsiClient("<USERNAME>", "<PASSWORD>")
