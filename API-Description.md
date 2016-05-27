@@ -13,7 +13,7 @@ It's possible to pass params both as JSON or POST params
 | URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/sync |
 | --- | --- |
 | Method | PATCH |
-| Request Content | JSON encoded array list of inventory structs. Each struct has to contain "barcode" param, which will be used to lookup related item in inventory. Unnecessary params can be omitted, in that case they will not be updated. |
+| Request Content | JSON encoded array list of [inventory structs](#base-inventory-struct). Each struct has to contain "barcode" param, which will be used to lookup related item in inventory. Unnecessary params can be omitted, in that case they will not be updated. |
 
 Batch example:
 ```json
