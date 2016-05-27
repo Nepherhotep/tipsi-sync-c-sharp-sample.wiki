@@ -52,11 +52,14 @@ Same, as Sync Inventory Endpoint, except will clear inventory not listed in the 
 | bottle_size | Bottle size in ml, int |
 | in_stock | Amount of items in stock (regular price), int |
 
-Wine Inventory Struct
+## Wine Inventory Struct
+
 Same as Base Inventory Struct, +additional param:
-Field Name	Description
-wine	Related wine, struct
-Wine Struct
+| Field Name | Description |
+| --- | --- |
+| wine | Related wine, struct |
+
+## Wine Struct
 Field Name	
 Description
 id	Tipsi wine id, int
