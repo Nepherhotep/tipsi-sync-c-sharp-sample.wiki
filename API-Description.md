@@ -71,7 +71,7 @@ Same as Base Inventory Struct, +additional param:
 | varietals | list of [structs](#varietal-struct) |
 | country | [struct](#country-struct) |
 | region | [struct](#region-struct) |
-| sub_regions | list of [structs](#subregion-struct) |
+| sub_regions | list of [structs](#sub-region-struct) |
 | type | regular,fortified,sparkling,dessert,offdry |
 | color | Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red |
 | label_url | Url of wine label image, str |
