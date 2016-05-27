@@ -1,7 +1,7 @@
 # Sample
 
 Usage:
-```c-sharp
+```cs
 TipsiClient client = new TipsiClient("<USERNAME>", "<PASSWORD>")
 client.login()
 
