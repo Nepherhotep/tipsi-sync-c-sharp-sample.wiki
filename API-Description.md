@@ -76,7 +76,7 @@ Same as Base Inventory Struct, +additional param:
 | color | Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red |
 | label_url | Url of wine label image, str |
 | wine_url | URL to wine producer or re-seller |
-| pro_rating | list of [struct](#pro-rating-struct) |
+| pro_rating | list of [structs](#pro-rating-struct) |
 
 ## Winery Struct
 | Field Name | Description |
