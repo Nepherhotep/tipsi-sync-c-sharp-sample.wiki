@@ -3,7 +3,7 @@
 It's possible to pass params both as JSON or POST params
 
 
-| URL | https://DOMAIN/api/rest/v001/login/ |
+| URL | https://DOMAIN/api/rest/v001/login |
 | --- | --- |
 | Method | POST |
 | Params | username, password |
