@@ -31,7 +31,7 @@ Batch example:
  "bottle_size": 750}]
 ```
 
-## Sync Inventory with Clear
+## Sync Inventory With Clearing
 | URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/sync_clear
 | --- | --- |
 | Method | PATCH |
