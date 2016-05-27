@@ -66,17 +66,17 @@ Same as Base Inventory Struct, +additional param:
 | name | Wine name, str |
 | vintage | Wine vintage, str. Year (.e.g. "2003", "2005") or "NV" for non vintage |
 | winery | [struct](#winery-struct) |
-| vineyard | struct |
-| designation | struct |
-| varietals | list of structs |
-| country | struct |
-| region | struct |
-| sub_regions | list of structs |
+| vineyard | [struct](#vineyard-struct) |
+| designation | [struct](#designation-struct) |
+| varietals | list of [structs](#varietal-struct) |
+| country | [struct](#country-struct) |
+| region | [struct](#region-struct) |
+| sub_regions | list of [structs](#subregion-struct) |
 | type | regular,fortified,sparkling,dessert,offdry |
 | color | Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red |
 | label_url | Url of wine label image, str |
 | wine_url | URL to wine producer or re-seller |
-| pro_rating | list of structs |
+| pro_rating | list of [struct](#pro-rating-struct) |
 
 ## Winery Struct
 | Field Name | Description |
