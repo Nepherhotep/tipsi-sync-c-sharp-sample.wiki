@@ -53,71 +53,87 @@ Same, as Sync Inventory Endpoint, except will clear inventory not listed in the 
 | in_stock | Amount of items in stock (regular price), int |
 
 ## Wine Inventory Struct
-
 Same as Base Inventory Struct, +additional param:
+
 | Field Name | Description |
 | --- | --- |
 | wine | Related wine, struct |
 
 ## Wine Struct
-Field Name	
-Description
-id	Tipsi wine id, int
-name	Wine name, str
-vintage	Wine vintage, str. Year (.e.g. "2003", "2005") or "NV" for non vintage
-winery	struct
-vineyard	struct
-designation	struct
-varietals	list of structs
-country	struct
-region	struct
-sub_regions	list of structs
-type	regular,fortified,sparkling,dessert,offdry
-color	Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red
-label_url	Url of wine label image, str
-wine_url	URL to wine producer or re-seller
-pro_rating	list of structs
-Winery Struct
-Field Name	Description
-id	Winery id, int
-name	Winery name, str
-Vineyard Struct
-Field Name	Description
-id	Vineyard id, int
-name	Vineyard name, str
-description	Vineyard description, str
-Designation Struct
-Field Name	Description
-id	Designation id, int
-name	Designation name, str
-description	Designation description, str
-Varietal Struct
-Field Name	Varietal
-id	Varietal id, int
-name	Varietal name, str
-description	Varietal description, str
-Country Struct
-Field Name	Country
-id	Country id, int
-name	Country name, str
-description	Country description, str
-image_url	Map image url
-Region Struct
-Field Name	Region
-id	Region id, int
-name	Region name, str
-description	Region description, str
-image_url	Map image url
-Sub Region Struct
-Field Name	Sub Region
-id	Sub Region id, int
-name	Sub Region name, str
-description	Sub Region description, str
-image_url	Map image url
-Pro Rating Struct
-Field Name	Pro Rating
-name	Rating long name, str
-shortcut	Rating shortcut, str
-rating	Rating value, int: 0..100
-rating_description	Description of the given rating value
+| Field Name | Description |
+| --- | --- |
+| id | Tipsi wine id, int |
+| name | Wine name, str |
+| vintage | Wine vintage, str. Year (.e.g. "2003", "2005") or "NV" for non vintage |
+| winery | struct |
+| vineyard | struct |
+| designation | struct |
+| varietals | list of structs |
+| country | struct |
+| region | struct |
+| sub_regions | list of structs |
+| type | regular,fortified,sparkling,dessert,offdry |
+| color | Color density, int. Values from 1 to 3 - White, 4 - Rose, from 5 to 7 - Red |
+| label_url | Url of wine label image, str |
+| wine_url | URL to wine producer or re-seller |
+| pro_rating | list of structs |
+
+## Winery Struct
+| Field Name | Description |
+| --- | --- |
+| id	Winery id, int |
+| name	Winery name, str |
+
+## Vineyard Struct
+| Field Name	Description |
+| --- | --- |
+| id | Vineyard id, int |
+| name |  name, str |
+| description | description, str |
+
+## Designation Struct
+Field Name | Description |
+| --- | --- |
+| id | Designation id, int |
+| name | Designation name, str |
+| description | Designation description, str |
+
+## Varietal Struct
+| Field Name | Varietal |
+| --- | --- |
+| id | Varietal id, int |
+| name | Varietal name, str |
+| description | Varietal description, str |
+
+## Country Struct
+| Field Name | Country |
+| --- | --- |
+| id | Country id, int |
+| name | Country name, str |
+| description | Country description, str |
+| image_url | Map image url |
+
+## Region Struct
+| Field Name | Region |
+| --- | --- |
+| id | Region id, int |
+| name | Region name, str |
+| description | Region description, str |
+| image_url | Map image url |
+
+## Sub Region Struct
+Field Name | Sub Region |
+| --- | --- |
+| id | Sub Region id, int |
+| name | Sub Region name, str |
+| description | Sub Region description, str |
+| image_url | Map image url |
+
+## Pro Rating Struct
+| Field Name | Pro Rating |
+| --- | --- |
+| name | Rating long name, str |
+| shortcut | shortcut, str |
+| rating | Rating value, int: 0..100 |
+| rating_description | Description of the given rating value |
  
