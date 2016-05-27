@@ -53,11 +53,12 @@ Same, as [Sync Inventory Endpoint](#sync-inventory), except will clear inventory
 | in_stock | Amount of items in stock (regular price), int |
 
 ## Wine Inventory Struct
-Same as Base Inventory Struct, +additional param:
+Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 
 | Field Name | Description |
 | --- | --- |
 | wine | Related wine, struct |
+| status | Matching status, str - it can be 'match_pending', 'in_progress' or 'match_complete' |
 
 ## Wine Struct
 | Field Name | Description |
