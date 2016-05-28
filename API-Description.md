@@ -44,7 +44,7 @@ Same, as [Sync Inventory Endpoint](#sync-inventory), except will clear inventory
 | --- | --- |
 | id | Inventory id, int |
 | price | Item price, float |
-| barcodes | List of barcodes (list of strings) - each barcode has to be unique per retail store, otherwise backend will report error |
+| barcodes | List of barcodes (list of strings) - each barcode has to be unique per retail store, otherwise backend will report validation error |
 | special_price | Special price, float | 
 | special_price_on | Special price enabled/disable, bool |
 | special_price_amount | Amount of items in stock with special price, int |
