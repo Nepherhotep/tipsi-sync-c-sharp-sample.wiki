@@ -87,7 +87,7 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | name | Winery name, str |
 
 ## Vineyard Struct
-| Field Name	Description |
+| Field Name | Description |
 | --- | --- |
 | id | Vineyard id, int |
 | name | name, str |
