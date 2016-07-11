@@ -24,22 +24,28 @@ It's possible to pass params both as JSON or POST params
 Same, as [Sync Inventory Endpoint](#sync-inventory), except will clear inventory not listed in the batch. It's a safe method as it will just mark in_stock parameter to 0. For real inventory deletion DELETE method should be used upon each inventory item.
 
 ## List Wine Inventory
-| URL | https://DOMAIN/api/rest/v001/store/STORE ID/wine/ |
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/wine |
 | --- | --- |
 | Method | GET |
 | GET Params | List of fields for each struct [inventory structs](#base-inventory-struct). If not specified which fields to fetch for a given struct, it will contain only "id" parameter. Param name, related to a given struct, listed below struct tables |
 
 ```
-https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine/?wine_fields=id,winery,region&inventory_fields=id,wine&winery_fields=id,name&region_fields=id,name,description,image_url
+https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine?wine_fields=id,winery,region&inventory_fields=id,wine&winery_fields=id,name&region_fields=id,name,description,image_url
 ```
 
 
 ## List Drink Inventory
-| URL | https://DOMAIN/api/rest/v001/store/STORE ID/drink/ |
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/drink |
 | --- | --- |
 | Method | GET |
 | GET Params | List of fields for each struct [inventory structs](#base-inventory-struct), similar to wine list. |
 
+
+## Get Product By Barcode
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/<BARCODE> |
+| --- | --- |
+| Method | GET |
+| GET Params | List of fields for each struct [inventory structs](#base-inventory-struct) |
 
 # Structs
 ## Base Inventory Struct
