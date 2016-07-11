@@ -84,7 +84,7 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 
 | Field Name | Description |
 | --- | --- |
-| drink | Related drink, struct |
+| drink | Related drink, [struct](#drink-struct) |
 | status | Matching status, str - it can be match_pending, in_progress or match_complete |
 
 Param name: **inventory_fields**
