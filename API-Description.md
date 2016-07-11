@@ -15,21 +15,6 @@ It's possible to pass params both as JSON or POST params
 | Method | PATCH |
 | Request Content | JSON encoded array list of [inventory structs](#base-inventory-struct). Each struct has to contain "barcode" param, which will be used to lookup related item in inventory. Unnecessary params can be omitted, in that case they will not be updated. By the way, as barcode is used to lookup inventory, inventory "id" param is prohibited here due to the request will be ambiguous, thus trying to use it will cause error with HTTP respone 400. |
 
-Batch example:
-```json
-[{"barcode": "009-234-123",
-  "price": 34.4,
-  "in_stock": 12,
-  "bottle_size": 750},
-{"barcode": "111-234-999",
-  "price": 10,
-  "in_stock": 3,
-  "bottle_size": 750},
-{"barcode": "9-734-22-9",
- "price": 11,
- "in_stock": 15,
- "bottle_size": 750}]
-```
 
 ## Sync Inventory With Clearing
 | URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/sync_clear
@@ -37,6 +22,24 @@ Batch example:
 | Method | PATCH |
 
 Same, as [Sync Inventory Endpoint](#sync-inventory), except will clear inventory not listed in the batch. It's a safe method as it will just mark in_stock parameter to 0. For real inventory deletion DELETE method should be used upon each inventory item.
+
+## List Wine Inventory
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/wine/ |
+| --- | --- |
+| Method | GET |
+| GET Params | List of fields for each struct [inventory structs](#base-inventory-struct). If not specified which fields to fetch for a given struct, it will contain only "id" parameter. Param name, related to a given struct, listed below struct tables |
+
+```
+https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine/?wine_fields=id,winery,region&inventory_fields=id,wine&winery_fields=id,name&region_fields=id,name,description,image_url
+```
+
+
+## List Drink Inventory
+| URL | https://DOMAIN/api/rest/v001/store/STORE ID/drink/ |
+| --- | --- |
+| Method | GET |
+| GET Params | List of fields for each struct [inventory structs](#base-inventory-struct), similar to wine list. |
+
 
 # Structs
 ## Base Inventory Struct
@@ -53,6 +56,8 @@ Same, as [Sync Inventory Endpoint](#sync-inventory), except will clear inventory
 | bottle_size | Bottle size in ml, int |
 | in_stock | Amount of items in stock (regular price), int |
 
+Param name: **inventory_fields**
+
 ## Wine Inventory Struct
 Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 
@@ -60,6 +65,8 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | --- | --- |
 | wine | Related wine, struct |
 | status | Matching status, str - it can be match_pending, in_progress or match_complete |
+
+Param name: **inventory_fields**
 
 ## Wine Struct
 | Field Name | Description |
@@ -80,11 +87,15 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | wine_url | URL to wine producer or re-seller |
 | pro_rating | list of [structs](#pro-rating-struct) |
 
+Param name: **wine_fields**
+
 ## Winery Struct
 | Field Name | Description |
 | --- | --- |
 | id | Winery id, int |
 | name | Winery name, str |
+
+Param name: **winery_fields**
 
 ## Vineyard Struct
 | Field Name | Description |
@@ -93,6 +104,8 @@ Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
 | name | name, str |
 | description | description, str |
 
+Param name: **vineyard_fields**
+
 ## Designation Struct
 Field Name | Description |
 | --- | --- |
@@ -100,12 +113,16 @@ Field Name | Description |
 | name | Designation name, str |
 | description | Designation description, str |
 
+Param name: **designation_fields**
+
 ## Varietal Struct
 | Field Name | Varietal |
 | --- | --- |
 | id | Varietal id, int |
 | name | Varietal name, str |
 | description | Varietal description, str |
+
+Param name: **varietal_fields**
 
 ## Country Struct
 | Field Name | Country |
@@ -115,6 +132,8 @@ Field Name | Description |
 | description | Country description, str |
 | image_url | Map image url |
 
+Param name: **country_fields**
+
 ## Region Struct
 | Field Name | Region |
 | --- | --- |
@@ -122,6 +141,8 @@ Field Name | Description |
 | name | Region name, str |
 | description | Region description, str |
 | image_url | Map image url |
+
+Param name: **region_fields**
 
 ## Sub Region Struct
 Field Name | Sub Region |
@@ -131,6 +152,8 @@ Field Name | Sub Region |
 | description | Sub Region description, str |
 | image_url | Map image url |
 
+Param name: **sub_region_fields**
+
 ## Pro Rating Struct
 | Field Name | Pro Rating |
 | --- | --- |
@@ -138,4 +161,6 @@ Field Name | Sub Region |
 | shortcut | shortcut, str |
 | rating | Rating value, int: 0..100 |
 | rating_description | Description of the given rating value |
+
+Param name: **pro_rating_fields**
  
