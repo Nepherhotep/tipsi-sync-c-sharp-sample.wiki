@@ -45,7 +45,8 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine?wine_fields=id,win
 | URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/<BARCODE> |
 | --- | --- |
 | Method | GET |
-| GET Params | List of fields for each struct [inventory structs](#base-inventory-struct) |
+| GET Params | List of fields for each struct [inventory structs](#base-inventory-struct). If not specified which fields to fetch for a given struct, it will contain only "id" parameter. Param name, related to a given struct, listed below struct tables.
+https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/barcode/123475800?wine_fields=id,winery,region&inventory_fields=id,wine&winery_fields=id,name&region_fields=id,name,description,image_url |
 
 # Structs
 ## Base Inventory Struct
