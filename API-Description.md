@@ -197,6 +197,7 @@ Param name: **pro_rating_fields**
 | country | Country, [struct](#country-struct) |
 | label_url | Drink label url |
 
+Param name: **drink_fields**
 
 ## Drink Producer Struct
 
