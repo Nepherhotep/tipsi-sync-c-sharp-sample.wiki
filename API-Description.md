@@ -185,4 +185,17 @@ Param name: **sub_region_fields**
 | rating_description | Description of the given rating value |
 
 Param name: **pro_rating_fields**
- 
+
+## Drink Struct
+
+| Field Name | Pro Rating |
+| --- | --- |
+| name | Drink name, str |
+| description | Drink description, str |
+| drink_type | beer, spirits, cocktail or other |
+| producer | Drink producer, struct |
+| country | Country, struct |
+| label_url | Drink label url |
+
+
+Param name: **drink_fields**
