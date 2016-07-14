@@ -138,7 +138,7 @@ Field Name | Description |
 Param name: **designation_fields**
 
 ## Varietal Struct
-| Field Name | Varietal |
+| Field Name | Description |
 | --- | --- |
 | id | Varietal id, int |
 | name | Varietal name, str |
@@ -147,7 +147,7 @@ Param name: **designation_fields**
 Param name: **varietal_fields**
 
 ## Country Struct
-| Field Name | Country |
+| Field Name | Description |
 | --- | --- |
 | id | Country id, int |
 | name | Country name, str |
@@ -157,7 +157,7 @@ Param name: **varietal_fields**
 Param name: **country_fields**
 
 ## Region Struct
-| Field Name | Region |
+| Field Name | Description |
 | --- | --- |
 | id | Region id, int |
 | name | Region name, str |
@@ -167,7 +167,7 @@ Param name: **country_fields**
 Param name: **region_fields**
 
 ## Sub Region Struct
-Field Name | Sub Region |
+| Field Name | Description |
 | --- | --- |
 | id | Sub Region id, int |
 | name | Sub Region name, str |
@@ -177,12 +177,20 @@ Field Name | Sub Region |
 Param name: **sub_region_fields**
 
 ## Pro Rating Struct
-| Field Name | Pro Rating |
+| Field Name | Description |
 | --- | --- |
 | name | Rating long name, str |
 | shortcut | shortcut, str |
 | rating | Rating value, int: 0..100 |
 | rating_description | Description of the given rating value |
+
+Param name: **pro_rating_fields**
+
+## Wine Style Score Struct
+| Field Name | Description |
+| --- | --- |
+| name | Wine style name |
+| score | Wine style score |
 
 Param name: **pro_rating_fields**
 
