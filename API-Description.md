@@ -189,15 +189,17 @@ Param name: **pro_rating_fields**
 ## Wine Style Score Struct
 | Field Name | Description |
 | --- | --- |
-| name | Wine style name |
-| score | Wine style score |
+| id | Wine style id, int |
+| name | Wine style name, str |
+| score | Wine style score, int |
 
 Param name: **style_fields**
 
 ## Drink Struct
 
-| Field Name | Pro Rating |
+| Field Name | Description |
 | --- | --- |
+| id | Drink id, int |
 | name | Drink name, str |
 | description | Drink description, str |
 | drink_type | beer, spirits, cocktail or other |
@@ -209,8 +211,9 @@ Param name: **drink_fields**
 
 ## Drink Producer Struct
 
-| Field Name | Pro Rating |
+| Field Name | Description |
 | --- | --- |
+| id | Drink producer id, int |
 | name | Drink name, str |
 | description | Producer description, str |
 
