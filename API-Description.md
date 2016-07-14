@@ -192,7 +192,7 @@ Param name: **pro_rating_fields**
 | name | Wine style name |
 | score | Wine style score |
 
-Param name: **pro_rating_fields**
+Param name: **style_fields**
 
 ## Drink Struct
 
