@@ -233,3 +233,16 @@ Param name: **drink_fields**
 | description | Producer description, str |
 
 Param name: **producer_fields**
+
+## Food Struct
+
+| Field Name | Description |
+| --- | --- |
+| id | Food id, int |
+| meal | Meal name, str |
+| preparation | Preparation name, str (or None) |
+| image_url | Food image (unselected) |
+| image_selected_url | Food image (selected) |
+
+
+Param name: **producer_fields**
