@@ -123,6 +123,8 @@ Param name: **inventory_fields**
 | wine_url | URL to wine producer or re-seller |
 | pro_rating | list of [structs](#pro-rating-struct) |
 | style_scoring | list of [structs](#wine-style-score-struct) |
+| food_scoring | list of [structs](#food-score-struct) |
+
 
 Param name: **wine_fields**
 
