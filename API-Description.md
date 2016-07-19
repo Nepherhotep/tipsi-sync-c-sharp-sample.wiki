@@ -45,14 +45,14 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine?wine_fields=id,win
 | URL | https://DOMAIN/api/rest/v001/food |
 | --- | --- |
 | Method | GET |
-| GET Params | List of fields for each struct [food structs](#food-struct). |
+| GET Params | "food_fields" - list of fields for food struct [food structs](#food-struct). |
 
 
 ## List Wine Styles
 | URL | https://DOMAIN/api/rest/v001/wine_style |
 | --- | --- |
 | Method | GET |
-| GET Params | List of fields for each struct [wine style structs](#wine-style-struct). |
+| GET Params | "style_fields" - list of fields for wine style struct [wine style structs](#wine-style-struct). |
 
 
 ## Get Product By Barcode
