@@ -218,7 +218,7 @@ Param name: **style_fields**
 | id | Food id, int |
 | score | Food score, int |
 
-Param name: **style_fields**
+Param name: **food_fields**
 
 ## Drink Struct
 
