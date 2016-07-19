@@ -244,5 +244,11 @@ Param name: **producer_fields**
 | image_url | Food image (unselected) |
 | image_selected_url | Food image (selected) |
 
+## Wine Style Struct
 
-Param name: **food_fields**
+| Field Name | Description |
+| --- | --- |
+| id | Wine style id, int |
+| name | Style name, str |
+
+Param name: **style_fields**
