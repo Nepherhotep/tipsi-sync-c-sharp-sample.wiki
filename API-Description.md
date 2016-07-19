@@ -212,6 +212,14 @@ Param name: **pro_rating_fields**
 
 Param name: **style_fields**
 
+## Food Score Struct
+| Field Name | Description |
+| --- | --- |
+| id | Food id, int |
+| score | Food score, int |
+
+Param name: **style_fields**
+
 ## Drink Struct
 
 | Field Name | Description |
