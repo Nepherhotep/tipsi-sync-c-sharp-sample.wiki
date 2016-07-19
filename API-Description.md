@@ -41,6 +41,20 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine?wine_fields=id,win
 | GET Params | List of fields for each struct [inventory structs](#base-inventory-struct), similar to wine list. |
 
 
+## List Food
+| URL | https://DOMAIN/api/rest/v001/food |
+| --- | --- |
+| Method | GET |
+| GET Params | List of fields for each struct [food structs](#food-struct). |
+
+
+## List Wine Styles
+| URL | https://DOMAIN/api/rest/v001/wine_style |
+| --- | --- |
+| Method | GET |
+| GET Params | List of fields for each struct [wine style structs](#wine-style-struct). |
+
+
 ## Get Product By Barcode
 | URL | https://DOMAIN/api/rest/v001/store/STORE ID/barcode/BARCODE |
 | --- | --- |
