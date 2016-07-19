@@ -245,4 +245,4 @@ Param name: **producer_fields**
 | image_selected_url | Food image (selected) |
 
 
-Param name: **producer_fields**
+Param name: **food_fields**
