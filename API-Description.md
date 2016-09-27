@@ -124,6 +124,7 @@ Param name: **inventory_fields**
 | pro_rating | list of [structs](#pro-rating-struct) |
 | style_scoring | list of [structs](#wine-style-score-struct) |
 | food_scoring | list of [structs](#food-score-struct) |
+| winemakers_note | A note from wine producer |
 
 
 Param name: **wine_fields**
