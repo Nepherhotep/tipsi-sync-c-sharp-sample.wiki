@@ -80,6 +80,7 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/barcode/BARCODE?wine_fi
 | abv | Alcohol by value, float | 
 | bottle_size | Bottle size in ml, int |
 | in_stock | Amount of items in stock (regular price), int |
+| updated | Last inventory update date and time |
 
 Param name: **inventory_fields**
 
