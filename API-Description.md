@@ -66,6 +66,12 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/wine?wine_fields=id,win
 https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/barcode/BARCODE?wine_fields=id,winery,region&inventory_fields=id,wine&winery_fields=id,name&region_fields=id,name,description,image_url
 ```
 
+## Full Text Search
+| URL | https://DOMAIN/api/rest/v001/fts/ |
+| --- | --- |
+| Method | GET |
+| GET Params | query - search query, wines_only, drinks_only - filter drinks or wines, [fts struct fields](#fts-struct) |
+
 # Structs
 ## Base Inventory Struct
 | Field Name | Description |
@@ -83,6 +89,16 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/barcode/BARCODE?wine_fi
 | updated | Last inventory update date and time |
 
 Param name: **inventory_fields**
+
+
+## FTS Struct
+
+| Field Name | Description |
+| --- | --- |
+| rank | Matched item search rank, int |
+| drink | Related drink, [struct](#drink-struct) |
+| wine | Related wine, [struct](#wine-struct) |
+
 
 ## Wine Inventory Struct
 Same as [Base Inventory Struct](#base-inventory-struct), +additional params:
