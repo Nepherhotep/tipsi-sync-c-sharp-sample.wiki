@@ -72,6 +72,34 @@ https://DOMAIN.gettipsi.com/api/rest/v001/store/STORE ID/barcode/BARCODE?wine_fi
 | Method | GET |
 | GET Params | query - search query, wines_only, drinks_only - filter drinks or wines, [fts struct fields](#fts-struct) |
 
+### Example
+
+```javascript
+// GET /api/rest/v001/fts/?query=caymus&winery_fields=id%2Cname&pro_rating_fields=shortcut%2Crating&wine_fields=id%2Cpro_rating%2Cwinery Data: {"query": "caymus", "winery_fields": "id,name", "pro_rating_fields": "shortcut,rating", "wine_fields": "id,pro_rating,winery"} 
+
+// Response code: 200
+
+({
+     "count": 1,
+     "next": null,
+     "previous": null,
+     "results": [
+         {
+             "drink": null,
+             "id": 7200,
+             "rank": "0.0",
+             "wine": {
+                 "id": 6242,
+                 "pro_rating": [],
+                 "winery": {
+                     "id": 1243,
+                     "name": "Caymus"
+                 }
+             }
+         }
+     ]
+```
+
 # Structs
 ## Base Inventory Struct
 | Field Name | Description |
