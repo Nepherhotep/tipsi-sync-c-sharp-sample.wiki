@@ -1,1 +1,1 @@
-[Moved here](https://github.com/Nepherhotep/tipsi-sync-c-sharp-sample/blob/master/api.md)
+[Moved here](https://tipsi.gitbooks.io/integration-api/content/)
